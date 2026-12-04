@@ -1,0 +1,16 @@
+{
+  "name": "dharrat-alwazn",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:android": "npx cap add android && npx @capacitor/assets generate --android && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/assets": "^3.0.5"
+  }
+}
